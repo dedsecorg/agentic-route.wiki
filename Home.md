@@ -17,3 +17,4 @@
 ## Related Projects
 - [[agentic-dns|Agentic DNS]] — DNS orchestration layer (Pi-hole -> CoreDNS -> dnsdist -> Unbound)
 - **hermes-route** — private fork with real IPs, same engine
+
